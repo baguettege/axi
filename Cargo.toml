@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["bin/playground", "crates/axi-api","crates/axi-lexer", "crates/axi-parser", "crates/axi-runtime", "crates/axi-stdlib","crates/axi-syntax"]

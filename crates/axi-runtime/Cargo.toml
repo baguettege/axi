@@ -1,0 +1,8 @@
+[package]
+name = "axi-runtime"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axi-syntax = { path = "../axi-syntax" }
+thiserror = "2.0.18"

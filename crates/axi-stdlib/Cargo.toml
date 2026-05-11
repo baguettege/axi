@@ -1,0 +1,7 @@
+[package]
+name = "axi-stdlib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axi-api = { path = "../axi-api" }
